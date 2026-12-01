@@ -13,8 +13,8 @@ Use Python 3.10, PyTorch 2.6, and torchvision 0.21. From the repository root, in
 ```bash
 python -m pip install -r requirements-attribution.txt
 export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
-export CONFIG=/path/to/celeba_hq.yaml
-export DATA=/path/to/celeba_hq/train
+export CONFIG=configs/stage2/training/CelebA256/DiTDH-S_DINOv2-B.yaml
+export DATA=YOU_DATASETS_PATH/celeba_hq/train
 ```
 
 Use the original run config and artifacts to reproduce the paper. For a new run, start from [the example config](configs/celeba_hq.example.yaml) and set the decoder and normalization paths. The cache and cluster assignments must follow the training split's image order.
