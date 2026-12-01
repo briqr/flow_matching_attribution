@@ -1,10 +1,12 @@
 # Tracing Generated Samples to Training-Data Clusters in Flow-Matching Models
 
-Accepted at **Attrib** and **PriGM** NeurIPS 2026 workshops.
+Accepted at **Attrib** (oral) and **PriGM** NeurIPS 2026 workshops.
 [arXiv](https://arxiv.org/abs/2608.30081).
 
 We use RAE as the underlying flow-matching model, [RAE at `a4d18c4`](https://github.com/bytetriper/RAE/tree/a4d18c4db766419cbe7cb8c02cd9f7ceb0ec9041).
 The main training script was modified to add suport for LOCO (leave-one-cluster-out) training.
+
+Checkpoints are being released on huggingface. 
 
 ## Setup
 
