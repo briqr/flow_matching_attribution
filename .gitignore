@@ -1,0 +1,26 @@
+__pycache__
+wandb
+
+.DS_store
+/samples/
+/results/
+pretrained_models
+
+/models/
+__pycache__/
+*.pth
+.cache/
+/checkpoints/
+upload_to_hf.py
+/*.png
+/stats/
+/data/
+/ckpts/
+data
+# Local experiment configuration and generated artifacts.
+/configs/celeba_hq.yaml
+*.pt
+*.ckpt
+*.safetensors
+/slurm-*.out
+/*.log
